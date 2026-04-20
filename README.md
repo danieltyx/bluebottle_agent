@@ -9,7 +9,7 @@ DoorDash has no public consumer-ordering API. Uber Eats' consumer API is early-a
 
 ```bash
 cd /Users/danieltian/Local_Doc/bluebottle_agent
-npm install
+bun install
 cp .env.example .env
 ```
 
@@ -21,7 +21,7 @@ Fill `.env`:
 Then bootstrap:
 
 ```bash
-npm run bootstrap
+bun run bootstrap
 ```
 
 This prints a live-view URL. Open it in your browser, go to `doordash.com`, log in, confirm your delivery address is correct, then come back to the terminal and hit Enter. Copy the printed `BROWSERBASE_CONTEXT_ID` into `.env`.
@@ -39,18 +39,18 @@ Edit `src/config.ts`:
 Dry run (stops one click before Place Order, prints checkout summary):
 
 ```bash
-npm run dry-run
+bun run dry-run
 ```
 
 Actually submit:
 
 ```bash
-npm run order
+bun run order
 ```
 
 ## Troubleshooting
 
-- **"Not logged in"** — your Browserbase Context expired or the cookies weren't captured. Re-run `npm run bootstrap`.
+- **"Not logged in"** — your Browserbase Context expired or the cookies weren't captured. Re-run `bun run bootstrap`.
 - **Clicks the wrong item** — make the item `name` more specific (include size, e.g. `"New Orleans Iced Coffee 16oz"`), or add hints to `modifiers`.
 - **Cloudflare challenge on first navigation** — enable Advanced Stealth + residential proxy in your Browserbase project settings.
 - **Want to watch it run** — tail the session URL printed in the logs while the script runs.

@@ -1,4 +1,3 @@
-import "dotenv/config";
 import { defaultOrder } from "./config.js";
 import { runOrder } from "./order.js";
 

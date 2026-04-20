@@ -1,4 +1,3 @@
-import "dotenv/config";
 import { Browserbase } from "@browserbasehq/sdk";
 import readline from "node:readline/promises";
 import { stdin as input, stdout as output } from "node:process";
